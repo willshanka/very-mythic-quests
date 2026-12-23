@@ -294,12 +294,12 @@ export function subscribeNewQuestNotifications(
 
 export async function openFullJournalModal(): Promise<void> {
   if (!isOBRContext()) {
-    window.open("/modal.html", "_blank", "width=1120,height=760");
+    window.open("/very-mythic-quests/modal.html", "_blank", "width=1120,height=760");
     return;
   }
   await OBR.modal.open({
     id: MODAL_ID,
-    url: "/modal.html",
+    url: "/very-mythic-quests/modal.html",
     height: 760,
     width: 1120
   });
