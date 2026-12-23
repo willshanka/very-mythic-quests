@@ -1,4 +1,4 @@
-import { defineConfig } from "vite";
+import { defineConfig {(base: "/very-mythic-quests/")}, } from "vite";
 import react from "@vitejs/plugin-react";
 import { resolve } from "path";
 
