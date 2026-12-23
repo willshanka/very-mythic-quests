@@ -4,11 +4,11 @@
   "manifest_version": 1,
   "description": "Журнал квестів для Owlbear Rodeo з вкладками персонажів, налаштуваннями приватності, режимом відладки та сповіщеннями.",
   "author": "Owlbear Quest Journal",
-  "icon": "/icon.svg",
+  "icon": "/very-mythic-quests/icon.svg",
   "action": {
     "title": "Меню квестів",
-    "icon": "/icon.svg",
-    "popover": "/",
+    "icon": "/very-mythic-quests/icon.svg",
+    "popover": "/very-mythic-quests/",
     "height": 560,
     "width": 360
   }
